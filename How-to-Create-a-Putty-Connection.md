@@ -19,6 +19,6 @@
 
 <img width="1321" height="788" alt="image" src="https://github.com/user-attachments/assets/9fef7a37-b075-4c66-b6e0-966382121ae3" />
 
-**Note:-Now login with credentials and please note while you type password in Linux, the cursor will not move **
+## **Note:-Now login with credentials and please note while you type password in Linux, the cursor will not move **
 
 
