@@ -11,11 +11,11 @@
 
 <img width="901" height="869" alt="image" src="https://github.com/user-attachments/assets/99b7b879-7df8-4f73-8e5e-aa4a3723d4f6" />
 
-Now select the saved session and open it by double clicking or clicking open button at the bottom
+## Now select the saved session and open it by double clicking or clicking open button at the bottom
 
 <img width="901" height="885" alt="image" src="https://github.com/user-attachments/assets/422b6649-f58f-494c-b052-c99a604cb0f9" />
 
-The page opened will apppear as illustrated below:-
+## The page opened will apppear as illustrated below:-
 
 <img width="1321" height="788" alt="image" src="https://github.com/user-attachments/assets/9fef7a37-b075-4c66-b6e0-966382121ae3" />
 
