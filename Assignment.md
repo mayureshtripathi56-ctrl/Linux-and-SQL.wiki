@@ -1,10 +1,10 @@
 # TENANCY #
 
-## ## -- It may be defined as the server services you book on rent for official purpose. ##
+##-- It may be defined as the server services you book on rent for official purpose. ##
 
 # ON-PREMISE Vs Cloud #
 
-## ## -- ON-PREMISE may be said when you or organisation have your own datacenter but with cloud you can book the server services on rent with the vendor and need not require the physical data center setup. ##
+##-- ON-PREMISE may be said when you or organisation have your own datacenter but with cloud you can book the server services on rent with the vendor and need not require the physical data center setup. ##
 
 # Region ,AD & FD #
 
