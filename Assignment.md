@@ -8,4 +8,4 @@
 
 # Region ,AD & FD #
 
-## Region is distint geographic are where data centers are installed . AD are the datacenters available in the cities in that region. Generally client can book three Ads as a backup plan to secure the data. Fd is a grouping of servers in a rack with seperate power unit in AD. Generally three FDs constitute within one AD as a backup with seperate power units but within an AD. ## 
+##-- Region is distint geographic are where data centers are installed . AD are the datacenters available in the cities in that region. Generally client can book three Ads as a backup plan to secure the data. Fd is a grouping of servers in a rack with seperate power unit in AD. Generally three FDs constitute within one AD as a backup with seperate power units but within an AD. ## 
